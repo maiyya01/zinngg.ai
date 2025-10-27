@@ -1,0 +1,9 @@
+zingg\common\client\TestClientOption.class
+zingg\common\client\TestFieldDefinition.class
+zingg\common\client\TestArguments.class
+zingg\common\client\TestClient.class
+zingg\common\client\util\TestStopWordUtility.class
+zingg\common\client\util\TestStringRedactor$Args.class
+zingg\common\client\TestFieldDefUtil.class
+zingg\common\client\util\TestStringRedactor.class
+zingg\common\client\TestToCSV.class
